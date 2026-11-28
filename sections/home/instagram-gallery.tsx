@@ -9,9 +9,7 @@ export function InstagramGallery() {
     <section className="container-luxe section-spacing">
       <Reveal className="text-center" direction="up">
         <p className="eyebrow">Follow the House</p>
-        <h2 className="section-title mt-3">
-          @blossea
-        </h2>
+        <h2 className="section-title mt-3">@blossea</h2>
         <p className="section-copy mt-4 text-warmgray">
           Tag us to be featured. Tagged daily on our story.
         </p>

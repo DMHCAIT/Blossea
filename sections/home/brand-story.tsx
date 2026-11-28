@@ -17,7 +17,10 @@ function BrandStoryContent() {
   const y = useTransform(scrollYProgress, [0, 1], ['-8%', '12%']);
 
   return (
-    <section ref={ref} className="section-spacing relative overflow-hidden bg-ink-900 text-cream-100 noise-overlay">
+    <section
+      ref={ref}
+      className="section-spacing relative overflow-hidden bg-ink-900 text-cream-100 noise-overlay"
+    >
       <motion.div
         style={{ y }}
         className="absolute inset-0 scale-110"
@@ -46,9 +49,10 @@ function BrandStoryContent() {
           />
           <Reveal direction="up" delay={0.3}>
             <p className="section-copy mt-5 max-w-md text-cream-100/70 md:mt-7">
-              Blossea was founded on a single belief — that menswear should be made the slow
-              way. We source the world&apos;s finest natural fibres, cut in small runs, and finish
-              every seam by hand. No seasons wasted. No shortcuts taken.
+              Blossea was founded on a single belief — that menswear should be
+              made the slow way. We source the world&apos;s finest natural
+              fibres, cut in small runs, and finish every seam by hand. No
+              seasons wasted. No shortcuts taken.
             </p>
           </Reveal>
           <Reveal direction="up" delay={0.4}>
@@ -59,7 +63,9 @@ function BrandStoryContent() {
                 { num: '100%', label: 'Natural fibres' },
               ].map((stat) => (
                 <div key={stat.label}>
-                  <p className="font-serif text-3xl text-gold-200 md:text-4xl">{stat.num}</p>
+                  <p className="font-serif text-3xl text-gold-200 md:text-4xl">
+                    {stat.num}
+                  </p>
                   <p className="mt-1 text-[10px] uppercase tracking-ultra-wide text-cream-100/50">
                     {stat.label}
                   </p>
@@ -68,13 +74,20 @@ function BrandStoryContent() {
             </div>
           </Reveal>
           <Reveal direction="up" delay={0.5}>
-            <Link href="/about" className="btn-luxe mt-7 border border-cream-100/40 text-cream-100 hover:bg-cream-100 hover:text-ink-900 md:mt-10">
+            <Link
+              href="/about"
+              className="btn-luxe mt-7 border border-cream-100/40 text-cream-100 hover:bg-cream-100 hover:text-ink-900 md:mt-10"
+            >
               Our Story
             </Link>
           </Reveal>
         </div>
 
-        <Reveal direction="right" delay={0.2} className="relative hidden aspect-[4/5] overflow-hidden rounded-md lg:block">
+        <Reveal
+          direction="right"
+          delay={0.2}
+          className="relative hidden aspect-[4/5] overflow-hidden rounded-md lg:block"
+        >
           <Image
             src="https://images.pexels.com/photos/2974110/pexels-photo-2974110.jpeg?auto=compress&cs=tinysrgb&w=940&h=1180&fit=crop"
             alt="Blossea craft"
